@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>دعوت‌نامه | ساکنان سرزمین دور — شاهین زراعتی</title>
+  <style>
+    :root{
+      --bg:#f6f6f6;
+      --card:#fff;
+      --muted:#666;
+      --accent:#d8b946; /* زرد چرک پیشنهادی */
+      --text:#222;
+      --maxw:760px;
+      --radius:12px;
+    }
+    /* فونت: اگر فونت فارسی موردنظر رو محلی ندارید، مرورگر از sans-serif استفاده می‌کند */
+    body{font-family: "Vazir", "IRANSans", "Tahoma", "Segoe UI", Roboto, sans-serif; background:var(--bg); margin:0; padding:22px; color:var(--text); -webkit-font-smoothing:antialiased}
+    .wrap{max-width:var(--maxw); margin:18px auto; background:var(--card); border-radius:var(--radius); box-shadow:0 10px 30px rgba(0,0,0,.08); overflow:hidden}
+    .header{padding:22px 26px; text-align:center; background:linear-gradient(180deg, rgba(216,185,70,0.06), transparent);}
+    .logo{display:block; margin:0 auto 14px auto; width:140px; height:auto; object-fit:contain}
+    .poster{width:100%; display:block; max-height:520px; object-fit:cover}
+    .title{font-size:20px; margin:12px 0 6px 0; color:var(--text); font-weight:700}
+    .lead{color:var(--muted); margin:0 0 10px 0; line-height:1.6}
+    .content{padding:20px 28px; font-size:15px; line-height:1.9}
+    .meta{background:#fcfcfc; border:1px solid #eee; padding:12px 14px; border-radius:8px; margin:10px 0}
+    .meta p{margin:6px 0; color:var(--text)}
+    .strong{font-weight:700}
+    .cta{display:flex; gap:12px; flex-wrap:wrap; margin-top:16px}
+    .btn{
+      display:inline-block;
+      padding:10px 14px;
+      border-radius:8px;
+      text-decoration:none;
+      font-weight:700;
+      text-align:center;
+      min-width:160px;
+    }
+    .btn-ticket{background:var(--accent); color:#111}
+    .btn-contact{background:#111;color:#fff}
+    .foot{padding:18px 28px 28px 28px; font-size:13px; color:var(--muted); border-top:1px dashed #eee}
+    .invite-extra{margin-top:18px; padding:12px; border:1px dashed #ccc; border-radius:8px; background:#fafafa; color:var(--text)}
+    .field{display:block; width:100%; border:0; border-bottom:1px dashed #ddd; padding:8px 6px; margin:8px 0; background:transparent}
+    /* responsive */
+    @media (max-width:520px){
+      .title{font-size:18px}
+      .content{padding:14px}
+      .header{padding:16px}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap" role="main" aria-labelledby="invitation-title">
+    <div class="header" role="banner">
+      <!-- Poster: جایگزین شده با لینک مستقیم imgur -->
+      <img class="poster" src="https://i.imgur.com/sxPd87a.jpg" alt="پوستر نمایش ساکنان سرزمین دور">
+      <!-- Logo: اگر لینک لوگوی پارازن را دارید، جای LOGO_URL را عوض کنید -->
+      <!-- مثال: <img class="logo" src="https://i.imgur.com/YourLogo.png" alt="لوگوی پارازن"> -->
+      <img class="logo" src="PARAZAN_LOGO_PLACEHOLDER" alt="لوگوی گروه پارازَن (لطفاً URL لوگو را جایگزین کنید)">
+      <h1 id="invitation-title" class="title">دعوت‌نامه رسمی — شاهین زراعتی</h1>
+      <p class="lead">دعوتِ رسمی برای حضور در اجرای نمایش «ساکنان سرزمین دور»</p>
+    </div>
+
+    <div class="content" role="article">
+      <div class="meta" role="group" aria-label="مشخصات اجرا">
+        <p><span class="strong">عنوان نمایش:</span> ساکنان سرزمین دور</p>
+        <p><span class="strong">نویسنده و کارگردان:</span> شاهین زراعتی</p>
+        <p><span class="strong">محل اجرا:</span> تماشاخانه طهران</p>
+        <p><span class="strong">شروع اجرا:</span> ۱۷ آذر — <span class="strong">ساعت</span> ۱۹</p>
+        <p class="lead" style="margin-top:8px;color:var(--muted)">هم‌زمان با رونمایی پوستر، این دعوت‌نامه از طرف نویسنده و کارگردان این اثر صادر گردیده است. حضور شما موجب دلگرمی و ارتقای کیفیت هنری ما خواهد بود.</p>
+      </div>
+
+      <p>با سلام و احترام؛</p>
+      <p>اینجانب <strong>شاهین زراعتی</strong>، نویسنده و کارگردان نمایش مذکور، بدین‌وسیله از جناب‌عالی / سرکار عالی دعوت می‌کنم در یکی از شب‌های اجرای این اثر حضور داشته باشید. این اثر حاصل ماه‌ها پژوهش و تمرین جمعی است و حضور شما باعث مباهات و دلگرمی گروه خواهد شد.</p>
+
+      <div class="invite-extra" aria-label="بخش دعوت همراه">
+        <div style="font-weight:700; margin-bottom:8px">دعوت به همراه (اختیاری)</div>
+        <label style="font-size:13px; color:var(--muted)">نام دعوت‌کننده (در صورت تمایل):</label>
+        <input class="field" placeholder="مثال: نام و نام خانوادگی / سمت" value="">
+        <label style="font-size:13px; color:var(--muted); margin-top:6px">سمت دعوت‌کننده:</label>
+        <input class="field" placeholder="مثال: بازیگر / طراح / مدیر تولید" value="">
+        <div style="margin-top:10px; color:var(--muted); font-size:13px">*در صورت تمایل عوامل، می‌توانید نام و سمت خود را به‌عنوان همراه دعوت‌کننده اضافه کنید.</div>
+      </div>
+
+      <div class="cta" role="navigation" aria-label="عملیات">
+        <!-- لینک بلیت: این لینک را به لینک تیوال نمایش تغییر دهید -->
+        <a class="btn btn-ticket" href="YOUR_TIWAL_LINK_PLACEHOLDER" target="_blank" rel="noopener">خرید بلیت (تیوال)</a>
+        <a class="btn btn-contact" href="mailto:contact@parazan.art?subject=حضور در نمایش ساکنان سرزمین دور" target="_blank" rel="noopener">اطلاعات و هماهنگی</a>
+      </div>
+
+      <div class="foot" role="contentinfo">
+        در صورت تمایل به هماهنگی تاریخ حضور، لطفاً از طریق ایمیل یا شمارهٔ تماس زیر اقدام فرمایید.  
+        <div style="margin-top:6px"><strong>تماس:</strong> شماره تماس: ……… , ایمیل: contact@parazan.art</div>
+        <div style="margin-top:8px; color:var(--muted)">این دعوت‌نامه از طرف <strong>شاهین زراعتی</strong> (نویسنده و کارگردان) صادر شده است.</div>
+      </div>
+    </div>
+  </div>
+
+  <!--
+    راهنمای سریع:
+    1) اگر می‌خواهید لوگوی پارازَن نمایش داده شود، مقدار PARAZAN_LOGO_PLACEHOLDER را به لینک مستقیم فایل لوگو (مثلاً https://i.imgur.com/YourLogo.png) تغییر دهید.
+    2) مقدار YOUR_TIWAL_LINK_PLACEHOLDER را به لینک صفحهٔ تیوال نمایش تغییر دهید.
+    3) فایل را با نام invitation.html ذخیره کنید و طبق دستور قبلی (Netlify یا GitHub Pages) منتشر کنید.
+  -->
+</body>
+</html>
+```0
